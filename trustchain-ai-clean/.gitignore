@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+.backend-tools/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+.env
+.env.*
+!.env.example
+uploads/
+# Keep unredacted input samples local; tests use synthetic samples instead.
+backend/tests/fake_amazon_test_invoice.pdf
+backend/tests/invoice.pdf
+backend/tests/fixtures/invoice.pdf
+backend/tests/fixtures/gstincheck_*.json
